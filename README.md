@@ -10,7 +10,7 @@ Almost all of it is built with **Claude Code**: planning, coding, reviews, pull 
 
 - **171 merged pull requests** between Oct 12 and Dec 4, 2026 (about 8 weeks)
 - **Stack:** React, TypeScript, Vite, Tailwind CSS, React Router, TanStack Query
-- **Backend:** Supabase with 25 edge functions (Google reviews, chat assistant, prerender warm-up and more)
+- **Backend:** Supabase with 24 edge functions (Google reviews, chat assistant, prerender warm-up and more)
 - **Hosting:** Netlify, with build-time prerendering so every page in the sitemap ships as finished HTML
 
 ## What the work covers
